@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi 👋, I'm Vanshika
 
-<!--
-**Vanshikajouhri/Vanshikajouhri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BTech Student  
+💻 Aspiring Software Engineer  
+🚀 Passionate about Data Structures & Algorithms  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔥 About Me
+- 🌱 Currently learning **Data Structures & Algorithms in C++**
+- 💡 Solving problems on **LeetCode & Codeforces**
+- 🎯 Goal: Crack top tech internships & become a strong SDE
+- 📚 Focused on building strong fundamentals
+
+---
+
+## 🛠️ Tech Stack
+- 💻 Languages: C++, Python ,R 
+- 📊 Core Skills: Data Structures, Algorithms, Problem Solving
+- 🧠 Concepts: OOPs, Time & Space Complexity
+
+---
+
+## 📈 Coding Profiles
+- 🔹 LeetCode: https://leetcode.com/yourusername
+- 🔹 Codeforces: https://codeforces.com/profile/yourusername
+- 🔹 LinkedIn: https://linkedin.com/in/yourname
+
+---
+
+## 📌 Current Focus
+- Solving DSA problems daily
+- Improving problem-solving speed
+- Preparing for coding interviews
+
+---
+
+## ⚡ Fun Fact
+I believe consistency beats talent 🚀
