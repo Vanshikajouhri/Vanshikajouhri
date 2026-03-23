@@ -21,13 +21,6 @@
 
 ---
 
-## 📈 Coding Profiles
-- 🔹 LeetCode: https://leetcode.com/yourusername
-- 🔹 Codeforces: https://codeforces.com/profile/yourusername
-- 🔹 LinkedIn: https://linkedin.com/in/yourname
-
----
-
 ## 📌 Current Focus
 - Solving DSA problems daily
 - Improving problem-solving speed
